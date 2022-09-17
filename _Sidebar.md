@@ -1,0 +1,2 @@
+Cámaras encontradas
+Información
