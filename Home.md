@@ -29,3 +29,11 @@ Opinión: Mejor valorada y contenida en precio. No incluye panel solar
 ![SPYPOINT](https://m.media-amazon.com/images/I/619c9+K8dQL._AC_SX679_.jpg)
 
 ***
+
+* [SHIWOJIA - 196€](https://www.amazon.es/SHIWOJIA-Vigilancia-Inal%C3%A1mbrico-Recargable-Bidireccional/dp/B0888C5VP6?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=SHIWOJIA+582+Blanca+C%C3%A1mara+de+Vigilancia&qid=1624378908&sr=8-6&linkCode=sl1&tag=camarasipsite-21&linkId=f97e01c13267ea95e633016c98ace237&language=es_ES&ref_=as_li_ss_tl)
+
+Opinión: Buena relación calidad-precio
+
+![SPYPOINT](https://images-na.ssl-images-amazon.com/images/I/41yJtdj4TDL.__AC_SX300_SY300_QL70_ML2_.jpg)
+
+***
