@@ -12,6 +12,7 @@ OPINIONES: Configuración compleja, no hay otros gastos de espacio web etc, cone
 
 ![SPYPOINT](https://images-na.ssl-images-amazon.com/images/I/61gqW94Kk1S.__AC_SX300_SY300_QL70_ML2_.jpg)
 
+Con Batería o Energía Solar
 ***
 
 * [REOLINK - 299€](https://www.amazon.es/Reolink-Security-Camera-Go-PT/dp/B08793V6VZ/ref=sr_1_14?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=camara+bateria+con+sim+4g&qid=1663484806&s=electronics&sr=1-14)
