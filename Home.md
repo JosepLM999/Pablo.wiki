@@ -21,3 +21,11 @@ Opinión: Parece OK, Con Batería o Energía Solar (no incluido)
 ![SPYPOINT](https://m.media-amazon.com/images/I/81smW-uhjdL._AC_SX679_.jpg)
 
 ***
+
+* [Reolink Go Camara Solar 3G/4G - 229€](https://www.amazon.es/Reolink-Exteriores-Recargable-conectividad-Compatible/dp/B07JFWRHN3/ref=sr_1_9?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3P37QTPTLH03E&keywords=camara+vigilancia+4G+y+bateria&qid=1663488942&s=electronics&sprefix=camara+vigilancia+4g+y+bateria%2Celectronics%2C81&sr=1-9)
+
+Opinión: Mejor valorada y contenida en precio. No incluye panel solar
+
+![SPYPOINT](https://m.media-amazon.com/images/I/619c9+K8dQL._AC_SX679_.jpg)
+
+***
