@@ -2,9 +2,9 @@
 
 * [CAMARA ESPÍA CAZA - 149€](https://www.amazon.es/Suntekcam-900Plus-vigilancia-servidor-impermeabilidad/dp/B09MCM23LD/ref=sr_1_3?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=17U86P6C3YDWB&keywords=camara+vigilancia+pilas+tarjeta+sim&qid=1663395517&s=electronics&sprefix=camara+vigilancia+pilas+tarjeta+sim%2Celectronics%2C86&sr=1-3)
 
-![CÁMARA ESPÍA CAZA](https://images-na.ssl-images-amazon.com/images/I/71tUdGVmDwL.__AC_SX300_SY300_QL70_ML2_.jpg)
-
 OPINIONES: Configuración compleja, no hay otros gastos de espacio web etc, conector alimentación mal puesto en la parte trasera
+
+![CÁMARA ESPÍA CAZA](https://images-na.ssl-images-amazon.com/images/I/71tUdGVmDwL.__AC_SX300_SY300_QL70_ML2_.jpg)
 
 ***
 
@@ -12,9 +12,12 @@ OPINIONES: Configuración compleja, no hay otros gastos de espacio web etc, cone
 
 ![SPYPOINT](https://images-na.ssl-images-amazon.com/images/I/61gqW94Kk1S.__AC_SX300_SY300_QL70_ML2_.jpg)
 
-Con Batería o Energía Solar
 ***
 
 * [REOLINK - 299€](https://www.amazon.es/Reolink-Security-Camera-Go-PT/dp/B08793V6VZ/ref=sr_1_14?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=camara+bateria+con+sim+4g&qid=1663484806&s=electronics&sr=1-14)
 
+Opinión: Parece OK, Con Batería o Energía Solar (no incluido)
+
 ![SPYPOINT](https://m.media-amazon.com/images/I/81smW-uhjdL._AC_SX679_.jpg)
+
+***
